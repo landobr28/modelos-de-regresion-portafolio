@@ -1,0 +1,13 @@
+{
+  "modelo": "Regresión de Poisson (frecuencia - tablas con exposición)",
+  "n_polizas": 58592,
+  "n_celdas": 296,
+  "tasa_global": 0.06396777717094485,
+  "AIC_poisson": 1462.4667417599821,
+  "BIC_poisson": 1525.2028524834911,
+  "devianza_gl": 1.324294162378005,
+  "pearson_gl": 1.2164576251653758,
+  "cameron_trivedi": 0.01784723999040431,
+  "AIC_NB2": 1796.564684058311,
+  "sobredispersion": true
+}

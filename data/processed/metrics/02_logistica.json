@@ -1,0 +1,17 @@
+{
+  "modelo": "Regresión Logística",
+  "n": 297,
+  "LLF": -120.91599687727845,
+  "LR_chi2": 168.11450214251573,
+  "pvalor_LR": 6.813959783531647e-31,
+  "pseudoR2_McFadden": 0.41008888678484967,
+  "AIC": 263.8319937545569,
+  "AUC_prueba": 0.785218253968254,
+  "accuracy_prueba": 0.7,
+  "precision_prueba": 0.6829268292682927,
+  "recall_prueba": 0.6666666666666666,
+  "f1_prueba": 0.6746987951807228,
+  "AUC_CV_media": 0.9011987433862434,
+  "odds_exang": 2.0223547700226856,
+  "odds_thalach_z": 0.5574174239240915
+}

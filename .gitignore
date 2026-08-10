@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*_inferencial_docs/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Credenciales (nunca subir)
+.kaggle/
+kaggle.json
+*.key
+
+# Entorno
+.env
+# Entregable para la tarea (no es parte del portafolio)
+Entregable_Modelos_de_Regresion.zip

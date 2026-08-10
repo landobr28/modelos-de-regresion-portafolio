@@ -1,0 +1,19 @@
+# Analisis y ejecucion (la mayoria ya viene preinstalada en Anaconda)
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+statsmodels>=0.14
+scikit-learn>=1.3
+matplotlib>=3.7
+seaborn>=0.12
+
+# Descarga de datos desde Kaggle (para replicar la obtencion de datos)
+kaggle>=1.6
+
+# Ejecucion/navegacion de notebooks
+jupyterlab>=4.0
+nbclient>=0.9
+nbconvert>=7.0
+
+# Generacion del informe PDF
+reportlab>=4.0

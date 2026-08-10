@@ -1,0 +1,21 @@
+{
+  "modelo": "Modelo no lineal de saturacion (crecimiento)",
+  "anio_corte": 2016,
+  "n_paises": 160,
+  "alpha_asin": 299999.9999911811,
+  "se_alpha": 9328048.15469422,
+  "IC_alpha_2.5": -18403166.954515442,
+  "IC_alpha_97.5": 18563467.66944986,
+  "beta_velocidad": 0.007515227129047116,
+  "se_beta": 0.23993031938850154,
+  "IC_beta_2.5": -0.4612326137240297,
+  "IC_beta_97.5": 0.4896846432076621,
+  "AIC_lineal": 3547.021453819818,
+  "R2_lineal": 0.32060445996864095,
+  "RMSE_lineal": 15568.478031442244,
+  "AIC_loglineal": 493.7159969815117,
+  "R2_loglineal": 0.39858028740215834,
+  "AIC_nolineal": 3137.942195954915,
+  "BIC_nolineal": 3144.092543585383,
+  "RMSE_nolineal": 17918.14852652958
+}
